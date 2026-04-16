@@ -1,16 +1,17 @@
-import Header from "./components/Header";
-import SobreMi from "./components/SobreMi";
+import "./App.css";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 import ListaProyectos from "./components/ListaProyectos";
-import Footer from "./components/Footer";
+import Contacto from "./components/Contacto";
 
 function App() {
   return (
-    <div>
-      <Header />
-      <SobreMi />
+    <>
+      <Navbar />
+      <Hero />
       <ListaProyectos />
-      <Footer />
-    </div>
+      <Contacto />
+    </>
   );
 }
 
