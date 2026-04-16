@@ -1,0 +1,128 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SCROLL SUAVE */
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f1a;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  border-radius: 20px;
+  z-index: 1000;
+}
+
+/* SECCIONES */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a5a);
+}
+
+/* HERO CONTENIDO */
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* AVATAR */
+.avatar {
+  width: 180px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+/* TEXTOS */
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* BOTONES HERO */
+.hero-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center; /* 🔥 ALINEA */
+}
+
+/* GRID PROYECTOS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CONTACTO */
+#contacto {
+  background: #1e1e2f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+  }
+
+  .navbar {
+    width: 90%;
+  }
+}
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  border-radius: 20px;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center; 
+}
+
+.ant-menu {
+  justify-content: center !important;
+}
+.navbar {
+  background: rgba(30, 30, 47, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 10px;
+}
+.avatar {
+  width: 180px;
+  height: 180px;
+  object-fit: cover; 
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
